@@ -96,8 +96,9 @@ export default function App() {
     }
   }
 
-  
+
   return (
+    <>
     <main>
       {gameWon && <Confetti />}
 
@@ -129,6 +130,17 @@ export default function App() {
             ? "New Game" 
             : "Roll"}
       </button>
+    
     </main>
+<footer className="footer-copyright">
+    <p>
+        © {new Date().getFullYear()} Tenzies Game by {' '}
+        <a href="https://www.instagram.com/omarsebah1/" target="_blank" rel="noopener noreferrer">
+            Omar
+        </a>
+        .
+    </p>
+</footer>
+  </>
   )
 }

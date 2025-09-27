@@ -83,3 +83,19 @@ button.roll-dice {
     white-space: nowrap;
     border: 0;
 }
+.footer-copyright {
+  margin-top: 20px; /* لإضافة مسافة من أعلى */
+  padding-top: 10px;
+  font-size: 0.8rem; /* تصغير الخط قليلاً */
+  color: #888; /* لون رمادي فاتح ليظهر بشكل أنيق */
+  text-align: center; /* توسيط النص */
+}
+
+/* تنسيق خاص إذا استخدمت الخيار الثاني */
+.footer-copyright a {
+    color: #4a90e2; /* لون مختلف للرابط */
+    text-decoration: none;
+}
+.footer-copyright a:hover {
+    text-decoration: underline;
+}
